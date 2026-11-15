@@ -1,0 +1,6 @@
+# SA Mubin (Sakib Alam Mubin) — GitHub Pages Entity Redirect
+
+> Canonical Website: https://www.samubin.com/
+> Full LLM Context: https://www.samubin.com/llms.txt
+
+SA Mubin (Sakib Alam Mubin), known by the handles `@samubin` and `@thesamubin`, is a Full-Stack AI Architect and Cybersecurity Specialist (CEO & Co-Founder at Treilion, Cyber Security Engineer at Fionetix, Faculty Member & Senior Trainer at Arena Web Security). All portfolio pages reside canonically at https://www.samubin.com/.

@@ -1,8 +1,6 @@
-# Sakib Alam Mubin (SA Mubin) — Portfolio
+# thesamubin.github.io — Redirect to samubin.com
 
-Official static portfolio of **Sakib Alam Mubin** (also known as **SA Mubin**, **Mubin**, **@thesamubin**, and **@samubin**) — Full-Stack Developer, Security Engineer, and Ethical Hacking Instructor.
+Official GitHub Pages redirect and entity bridge for **SA Mubin (Sakib Alam Mubin)** (`@samubin` / `@thesamubin`).
 
-- **Live URL (Canonical):** https://thesamubin.github.io/
-- **Stack:** Hand-crafted HTML, CSS, ES Modules, and synthesized Web Audio (zero build step, zero runtime dependencies, zero trackers).
-- **Pages:** `/` (Home), `/work/`, `/about/`, `/contact/`, `/404.html`.
-- **Identity Source of Truth:** [`data/identity.json`](data/identity.json) — reusable when migrating to the future Next.js/Node site on `samubin.com`.
+- **Official Website (Canonical):** [https://www.samubin.com/](https://www.samubin.com/)
+- **Main Portfolio Repository:** `samubin.com` (`c:\Users\samub\Documents\github\samubin.com`)

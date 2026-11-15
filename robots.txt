@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thesamubin.github.io/sitemap.xml
+Sitemap: https://www.samubin.com/sitemap.xml
